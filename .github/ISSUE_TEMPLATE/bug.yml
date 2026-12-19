@@ -1,0 +1,55 @@
+name: Report a bug
+description: Help reproduce a launch, editing, saving or export problem.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Leave out local URLs, keys, logs, attachments and personal data.
+        If a download failed, keep your tab open and try saving again before restarting.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did the problem happen?
+      options:
+        - Extraction or launch
+        - Drawing and editing
+        - Playback and performance
+        - Save, reopen or recovery
+        - AI direction
+        - Export
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: ShotDraft, Windows and browser versions
+      description: You can find the ShotDraft version in START-HERE.txt.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Start with a built-in scene if possible. For save problems, mention the file type and whether the download completed.
+      placeholder: |
+        1. Open Studio.
+        2. Choose Notes.
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What happened and what did you expect?
+      description: Mention any lost changes. Describe errors without private text or file paths.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public report
+      options:
+        - label: I removed private information and attachments.
+          required: true

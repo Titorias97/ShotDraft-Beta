@@ -1,0 +1,29 @@
+name: Suggest an improvement
+description: Describe an editing task or a confusing step.
+title: "[Workflow] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not attach files or share project details, service credentials or editor URLs.
+  - type: textarea
+    id: task
+    attributes:
+      label: What were you trying to direct?
+      description: Use an invented scene or a built-in example.
+    validations:
+      required: true
+  - type: textarea
+    id: friction
+    attributes:
+      label: Where did you get stuck?
+      description: Name the control or step you tried and the result you wanted.
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: ShotDraft version
+      description: See the first line of START-HERE.txt.
+    validations:
+      required: true
