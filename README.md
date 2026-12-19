@@ -5,9 +5,9 @@
 Sketch a gesture on a frame, place a doorway on a wall or direct a camera move.
 Export clean references for AI video. The editor runs locally in your browser.
 
-**[Download for Windows x64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.1/ShotDraft-v0.2.0-beta.1-windows-x64.zip)** · **[Download for Linux x86_64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.1/ShotDraft-v0.2.0-beta.1-linux-x86_64.tar.gz)** · [Release notes and checksums](https://github.com/Titorias97/ShotDraft-Beta/releases/tag/v0.2.0-beta.1)
+**[Download for Windows x64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.2/ShotDraft-v0.2.0-beta.2-windows-x64.zip)** · **[Download for Linux x86_64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.2/ShotDraft-v0.2.0-beta.2-linux-x86_64.tar.gz)** · [Release notes and checksums](https://github.com/Titorias97/ShotDraft-Beta/releases/tag/v0.2.0-beta.2)
 
-SparkDesign · Free early beta · v0.2.0-beta.1 · CPU rendering
+SparkDesign · Free early beta · v0.2.0-beta.2 · CPU rendering
 
 ## On the Mark
 
@@ -27,9 +27,13 @@ offline without an AI account.
 **[Watch Ironfall with sound · 12 seconds · MP4](media/ironfall.mp4?raw=true)**
 
 A slow lift, a shift of weight and a fast drop sell the weight of the blade.
-Watch the swing at full speed, then from a second angle. The greatsword
-appearance is available in the Linux build. The film uses a custom scene
+Watch the swing at full speed, then from a second angle. The film uses a custom scene
 with sparks, color grading and sound added in post.
+
+**Try the greatsword on Windows or Linux.** Open `examples/greatsword.shot`
+from the extracted folder. Compare the low guard at frame 0 with the raised
+guard at frame 24. Pause for a moment to see the sharper preview on larger
+displays. The example is an editable two-second study.
 
 ## Try it yourself
 
@@ -46,7 +50,7 @@ contain this feedback page and its media. The application source stays private.
 
 ### Windows x64
 
-1. Download the [ZIP](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.1/ShotDraft-v0.2.0-beta.1-windows-x64.zip) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.1/ShotDraft-v0.2.0-beta.1-windows-x64.zip.sha256). Check the SHA-256 digest against the release notes.
+1. Download the [ZIP](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.2/ShotDraft-v0.2.0-beta.2-windows-x64.zip) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.2/ShotDraft-v0.2.0-beta.2-windows-x64.zip.sha256). Check the SHA-256 digest against the release notes.
 2. Use **Extract All**. This build is unsigned. If Windows blocks it, stop and report the prompt. Keep Windows security protections enabled.
 3. Double-click **Start ShotDraft.cmd**. Choose **Action** to draw your first path.
 
@@ -54,11 +58,11 @@ Tested on a Windows 11 x64 development machine with Edge.
 
 ### Linux x86_64
 
-Download the [archive](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.1/ShotDraft-v0.2.0-beta.1-linux-x86_64.tar.gz) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.1/ShotDraft-v0.2.0-beta.1-linux-x86_64.tar.gz.sha256) into the same folder. Open a terminal there and run
+Download the [archive](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.2/ShotDraft-v0.2.0-beta.2-linux-x86_64.tar.gz) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.2/ShotDraft-v0.2.0-beta.2-linux-x86_64.tar.gz.sha256) into the same folder. Open a terminal there and run
 
 ```sh
-sha256sum -c ShotDraft-v0.2.0-beta.1-linux-x86_64.tar.gz.sha256 &&
-tar -xzf ShotDraft-v0.2.0-beta.1-linux-x86_64.tar.gz &&
+sha256sum -c ShotDraft-v0.2.0-beta.2-linux-x86_64.tar.gz.sha256 &&
+tar -xzf ShotDraft-v0.2.0-beta.2-linux-x86_64.tar.gz &&
 cd ShotDraft &&
 ./start-shotdraft.sh examples/studio.shot
 ```
