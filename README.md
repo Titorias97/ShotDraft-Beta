@@ -1,19 +1,31 @@
-# ShotDraft for Windows
+# ShotDraft
 
-**SparkDesign · Free early beta · Windows x64**
+**Draw the move you want. Preview it in 3D.**
 
-Block out a scene before generating the video. Draw a path, direct a gesture,
-move the camera and export the result as a visual reference. The editor runs
-in your browser on your own computer.
+Trace a hand gesture directly on a frame, place a doorway on a wall or
+plan a camera move. Export the shot as a visual reference for AI video.
 
-[Download the Windows beta](https://github.com/Titorias97/ShotDraft-Beta/releases/tag/v0.2.0-beta.1) · [Read the beta license](LICENSE.txt) · [Report an issue](https://github.com/Titorias97/ShotDraft-Beta/issues)
+**[Download the free Windows beta](https://github.com/Titorias97/ShotDraft-Beta/releases/tag/v0.2.0-beta.1)** · [Watch the 18-second demo](media/intro.mp4) · [Report an issue](https://github.com/Titorias97/ShotDraft-Beta/issues)
 
-![A drawn hand cue in Studio reaches the same mark four frames earlier in the revised take.](media/studio.gif)
+[![An orange arrow curves up from Ava’s wrist. Her right hand follows the drawn path.](media/intro.gif)](media/intro.mp4)
 
-*Studio, original and revised. Ava reaches the mark at frame 43 on the left
-and frame 39 on the right.*
+*Studio in slow motion. [Watch the full demo](media/intro.mp4) to compare the
+two takes and see a doorway added to the set.*
 
-## Get started
+## Try it in Studio
+
+| What you want to change | What to do |
+| --- | --- |
+| Where the hand goes | In **Notes**, select the right hand and draw from the wrist. Add the note and preview the gesture beside the original. |
+| When the hand arrives | Open **First Shot.html** for the [four-frame timing exercise](media/studio.gif). |
+| Where the entrance goes | In **Set pins**, click an empty wall and add a pin. Choose **Place set piece here** and **Door frame**, then preview the placement. |
+
+These edits run locally without an AI account. The video uses rendered
+Studio scenes with the drawing and pin replayed for clarity.
+
+## Install on Windows
+
+**SparkDesign · Windows x64 · v0.2.0-beta.1 · Unsigned**
 
 1. Under **Assets**, choose **ShotDraft-v0.2.0-beta.1-windows-x64.zip**.
    The automatic source archives contain only this feedback repository.
