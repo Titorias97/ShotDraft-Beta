@@ -1,0 +1,63 @@
+ShotDraft Linux Early Beta License
+===================================
+
+Publisher: SparkDesign
+Scope: ShotDraft 0.2.0 Linux x86_64 early beta
+Effective on the first authorized public release of this beta by SparkDesign.
+
+Using ShotDraft
+---------------
+
+The publisher grants you a non-exclusive, no-fee right to download, install and
+run the approved ShotDraft Linux beta on devices you control. You may use it
+to evaluate the software and to create personal or commercial work. You may
+make backup copies for your own use. There is no charge from the publisher
+for using this beta.
+
+The core app is free. SparkDesign may offer optional premium features for
+purchase in the future. No purchase is required to use the features included
+in this beta. A future purchase would be subject to the terms and price
+shown before purchase. This license does not include future paid extras.
+Any fees from third-party AI services are separate.
+
+This permission covers the released program and the included launcher,
+instructions and example scenes. You may edit the examples and incorporate
+them into your own projects, including rendered work. You may share your
+edited projects and renders. This permission does not include distributing
+the application, providing it as a hosted service, reselling it or repackaging
+the unmodified example library for others. Direct other users to the
+publisher's official download.
+
+The application source repository remains private. The publisher does not
+grant a general right to publish application code or distribute modified
+builds. Separate terms continue to apply to third-party components. See
+THIRD-PARTY-NOTICES.txt and the accompanying notices. Nothing in these terms
+restricts rights that applicable law does not allow the publisher to exclude.
+
+Your work and optional services
+-------------------------------
+
+The publisher claims no ownership of your original projects or renders.
+You remain responsible for rights to the materials you import and share.
+Provider terms may apply to outputs from other services.
+
+The editor runs locally. Using connected AI is optional. Before sending a
+request, review the shot, notes, context and images that will be included.
+The provider may process the request and charge your account even if an
+answer never reaches the editor. Offline request files and project versions
+can also hold private content. Check each copy before sharing it.
+
+Testing and support
+-------------------
+
+This is an early test build. Features and project formats may change.
+Keep backups, verify downloads and test with copies before using important
+material. The publisher does not promise future releases or a particular
+support response time. These terms do not limit any mandatory rights or
+remedies you have under applicable law.
+
+Use the designated ShotDraft GitHub Issues tracker for ordinary feedback.
+Do not post sensitive projects, credentials, personal information or local
+editor addresses in a public issue.
+
+Support: https://github.com/Titorias97/ShotDraft-Beta/issues

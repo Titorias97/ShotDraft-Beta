@@ -2,17 +2,36 @@
 
 **Draw the move you want. Preview it in 3D.**
 
-Trace a hand gesture directly on a frame, place a doorway on a wall or
-plan a camera move. Export the shot as a visual reference for AI video.
+Sketch a gesture on a frame, place a doorway on a wall or direct a camera move.
+Export clean references for AI video. The editor runs locally in your browser.
 
-**[Download the free Windows beta](https://github.com/Titorias97/ShotDraft-Beta/releases/tag/v0.2.0-beta.1)** · [Watch the 18-second demo](media/intro.mp4) · [Report an issue](https://github.com/Titorias97/ShotDraft-Beta/issues)
+**[Download for Windows x64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.1/ShotDraft-v0.2.0-beta.1-windows-x64.zip)** · **[Download for Linux x86_64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.1/ShotDraft-v0.2.0-beta.1-linux-x86_64.tar.gz)** · [Release notes and checksums](https://github.com/Titorias97/ShotDraft-Beta/releases/tag/v0.2.0-beta.1)
 
-[![An arrow marks a lift from Nova’s wrist. The prop rises to eye level while both hands stay attached.](media/intro.gif)](media/intro.mp4)
+SparkDesign · Free early beta · v0.2.0-beta.1 · CPU rendering
 
-*On the Mark in slow motion. [Watch the full demo](media/intro.mp4) to compare the
-two takes and see a doorway added to the set.*
+## On the Mark
 
-## Try the tools
+[![A drawn arrow lifts Nova’s wrist. The prop rises to eye level while both hands stay attached.](media/intro.gif)](media/intro.mp4?raw=true)
+
+**[Watch On the Mark · 18 seconds · MP4](media/intro.mp4?raw=true)**
+
+Compare the original and revised pose side by side, then see a wall pin turn
+into a doorway. The demo replays a drawing and a pin over a custom take based
+on **Steady Aim**. The arrow adjusts an existing animation. Both edits work
+offline without an AI account.
+
+## Ironfall
+
+[![The fighter braces, raises an oversized greatsword and drives it into the stone platform.](media/ironfall.gif)](media/ironfall.mp4?raw=true)
+
+**[Watch Ironfall with sound · 12 seconds · MP4](media/ironfall.mp4?raw=true)**
+
+A slow lift, a shift of weight and a fast drop sell the weight of the blade.
+Watch the swing at full speed, then from a second angle. The greatsword
+appearance is available in the Linux build. The film uses a custom scene
+with sparks, color grading and sound added in post.
+
+## Try it yourself
 
 | What you want to change | What to do |
 | --- | --- |
@@ -20,44 +39,56 @@ two takes and see a doorway added to the set.*
 | When the hand arrives | Open **First Shot.html** for the [four-frame timing exercise](media/studio.gif). |
 | Where the entrance goes | In **Set pins**, click an empty wall and add a pin. Choose **Place set piece here** and **Door frame**, then preview the placement. |
 
-These edits run locally without an AI account. The demo uses a custom take
-based on **Steady Aim**. The arrow adjusts the wrist on an existing animation.
-The drawing and wall pin are replayed over rendered frames.
+## Install
 
-## Install on Windows
+Download the package for your system. The automatic GitHub source archives
+contain this feedback page and its media. The application source stays private.
 
-**SparkDesign · Windows x64 · v0.2.0-beta.1 · Unsigned**
+### Windows x64
 
-1. Under **Assets**, choose **ShotDraft-v0.2.0-beta.1-windows-x64.zip**.
-   The automatic source archives contain only this feedback repository.
-   The application source remains private.
-2. Check the SHA-256 digest on the release page, then use **Extract All**.
-   This build is unsigned. If Windows blocks it, stop and report the prompt.
-   Keep Windows security protections enabled.
-3. Open **First Shot.html** for the interactive Studio exercise. Or double-click
-   **Start ShotDraft.cmd** and select **Action** to draw your first path.
-   Keep the terminal open while editing.
-4. Save a single scene with **Save .shot** or choose **Project → Save project**
-   for versions, references and the timeline. Check the downloaded file before
-   choosing **Confirm saved**. If the download fails, keep the tab open and retry.
+1. Download the [ZIP](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.1/ShotDraft-v0.2.0-beta.1-windows-x64.zip) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.1/ShotDraft-v0.2.0-beta.1-windows-x64.zip.sha256). Check the SHA-256 digest against the release notes.
+2. Use **Extract All**. This build is unsigned. If Windows blocks it, stop and report the prompt. Keep Windows security protections enabled.
+3. Double-click **Start ShotDraft.cmd**. Choose **Action** to draw your first path.
+
+Tested on a Windows 11 x64 development machine with Edge.
+
+### Linux x86_64
+
+Download the [archive](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.1/ShotDraft-v0.2.0-beta.1-linux-x86_64.tar.gz) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.1/ShotDraft-v0.2.0-beta.1-linux-x86_64.tar.gz.sha256) into the same folder. Open a terminal there and run
+
+```sh
+sha256sum -c ShotDraft-v0.2.0-beta.1-linux-x86_64.tar.gz.sha256 &&
+tar -xzf ShotDraft-v0.2.0-beta.1-linux-x86_64.tar.gz &&
+cd ShotDraft &&
+./start-shotdraft.sh examples/studio.shot
+```
+
+Run `./start-shotdraft.sh` without a file for a new project. Tested in Ubuntu
+26.04 under WSL. Native desktop auto-launch is unverified. If your browser
+stays closed, open the local address printed in the terminal.
+
+### Keep your work
+
+Leave the terminal open while editing. Use **Save .shot** for a single scene
+or **Project → Save project** for versions, references and the timeline.
+Check the downloaded file before choosing **Confirm saved**. If the download
+fails, keep the tab open and retry.
 
 ## What’s included
 
-All the features in this beta are free for personal and commercial projects
-under the [license](LICENSE.txt). The core app is free. SparkDesign may offer
-optional premium features for purchase in future releases.
-
-- Edit and preview scenes offline without an account. Explore 27 editable examples.
+- Edit and preview scenes offline without an account. Open **First Shot.html** for a guided exercise.
 - Export stills locally. Video export requires a separate FFmpeg installation with libx264.
 - Review AI requests offline. Connected AI is optional and a provider may charge for each request.
-- This is a CPU build tested on Windows 11 x64 with Edge on a development machine.
-  Other configurations may behave differently. Keep backups of important projects.
+
+The core app is free. All beta features are free for personal and commercial
+projects under the [Windows license](LICENSE.txt) or [Linux license](LICENSE-Linux.txt).
+SparkDesign may offer optional premium features in future releases.
 
 ## Feedback
 
 Search [existing issues](https://github.com/Titorias97/ShotDraft-Beta/issues)
-before choosing **New issue**. Use the bug form for errors and the workflow
-form for suggestions. Include the version and steps using a built-in scene.
+before choosing **New issue**. Include your system, the version and steps
+using a built-in scene.
 
 **Every issue is public.** Leave out editor URLs, personal paths, keys, private
 media, project files, AI requests, logs and account details. Do not post

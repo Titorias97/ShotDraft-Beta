@@ -23,7 +23,7 @@ body:
   - type: input
     id: build
     attributes:
-      label: ShotDraft version
-      description: See the first line of START-HERE.txt.
+      label: ShotDraft version and operating system
+      description: See RELEASE-NOTES.txt in the extracted folder.
     validations:
       required: true

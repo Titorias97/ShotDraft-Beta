@@ -24,8 +24,8 @@ body:
   - type: input
     id: environment
     attributes:
-      label: ShotDraft, Windows and browser versions
-      description: You can find the ShotDraft version in START-HERE.txt.
+      label: ShotDraft, operating system and browser versions
+      description: See RELEASE-NOTES.txt in the extracted folder.
     validations:
       required: true
   - type: textarea
