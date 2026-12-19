@@ -7,12 +7,12 @@ plan a camera move. Export the shot as a visual reference for AI video.
 
 **[Download the free Windows beta](https://github.com/Titorias97/ShotDraft-Beta/releases/tag/v0.2.0-beta.1)** · [Watch the 18-second demo](media/intro.mp4) · [Report an issue](https://github.com/Titorias97/ShotDraft-Beta/issues)
 
-[![An orange arrow curves up from Ava’s wrist. Her right hand follows the drawn path.](media/intro.gif)](media/intro.mp4)
+[![An arrow marks a lift from Nova’s wrist. The prop rises to eye level while both hands stay attached.](media/intro.gif)](media/intro.mp4)
 
-*Studio in slow motion. [Watch the full demo](media/intro.mp4) to compare the
+*On the Mark in slow motion. [Watch the full demo](media/intro.mp4) to compare the
 two takes and see a doorway added to the set.*
 
-## Try it in Studio
+## Try the tools
 
 | What you want to change | What to do |
 | --- | --- |
@@ -20,8 +20,9 @@ two takes and see a doorway added to the set.*
 | When the hand arrives | Open **First Shot.html** for the [four-frame timing exercise](media/studio.gif). |
 | Where the entrance goes | In **Set pins**, click an empty wall and add a pin. Choose **Place set piece here** and **Door frame**, then preview the placement. |
 
-These edits run locally without an AI account. The video uses rendered
-Studio scenes with the drawing and pin replayed for clarity.
+These edits run locally without an AI account. The demo uses a custom take
+based on **Steady Aim**. The arrow adjusts the wrist on an existing animation.
+The drawing and wall pin are replayed over rendered frames.
 
 ## Install on Windows
 
