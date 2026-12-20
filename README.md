@@ -1,4 +1,9 @@
-# ShotDraft
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="media/shotdraft-logo-dark.png">
+    <img src="media/shotdraft-logo-light.png" alt="ShotDraft" width="440">
+  </picture>
+</h1>
 
 **Draw on a scene. See the change in 3D.** Sketch a prop, direct a character and move the camera. Export the shot as a motion reference for your AI video model.
 
