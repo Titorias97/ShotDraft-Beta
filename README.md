@@ -6,7 +6,12 @@
 
 Free beta **v0.2.0-beta.4** by SparkDesign · Runs locally in your browser · No account required
 
-[![A hand-drawn arch becomes a yellow 3D prop in an alley. Open the full ShotDraft introduction.](media/shotdraft.gif)](media/shotdraft.mp4?raw=true)
+[![Sorbet Pier and High Five. Sketch a kiosk, a palm and a parasol on the pier, then draw two paths and watch Mia and Rio run in for a high five.](media/sorbet-pier.gif)](media/sorbet-pier.mp4?raw=true)
+
+**[Watch both scenes with sound · 0:19 · MP4](media/sorbet-pier.mp4?raw=true)**
+
+- **0:00 · Draw to Direct** — Sketch where the ice cream kiosk, palm and parasol should go. Add placement notes and preview the 3D assets from the library.
+- **0:09 · Draw to Animate** — Draw a route for each runner, then set the hand contact for a high five. Watch the replay from a second angle.
 
 **[Watch the introduction · 1:04 · MP4](media/shotdraft.mp4?raw=true)** · [Try a scene](#try-a-scene) · [Starter and Director Pro](#starter-and-director-pro) · [License](#license)
 
