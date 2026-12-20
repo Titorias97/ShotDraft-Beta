@@ -7,9 +7,9 @@
 
 **Draw on a scene. See the change in 3D.** Sketch a prop, direct a character and move the camera. Export the shot as a motion reference for your AI video model.
 
-**[Download for Windows x64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.4/ShotDraft-v0.2.0-beta.4-windows-x64.zip)** · **[Download for Linux x86_64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.4/ShotDraft-v0.2.0-beta.4-linux-x86_64.tar.gz)** · [Install](#install) · [Release notes and checksums](https://github.com/Titorias97/ShotDraft-Beta/releases/tag/v0.2.0-beta.4)
+**[Download for Windows x64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.5/ShotDraft-v0.2.0-beta.5-windows-x64.zip)** · **[Download for Linux x86_64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.5/ShotDraft-v0.2.0-beta.5-linux-x86_64.tar.gz)** · [Install](#install) · [Release notes and checksums](https://github.com/Titorias97/ShotDraft-Beta/releases/tag/v0.2.0-beta.5)
 
-Free beta **v0.2.0-beta.4** by SparkDesign · Runs locally in your browser · No account required
+Free beta **v0.2.0-beta.5** by SparkDesign · Runs locally in your browser · No account required
 
 [![Sorbet Pier and High Five. Sketch a kiosk, a palm and a parasol on the pier, then draw two paths and watch Mia and Rio run in for a high five.](media/sorbet-pier.gif)](media/sorbet-pier.mp4?raw=true)
 
@@ -89,7 +89,7 @@ Choose the package for your system and extract it to a writable folder. GitHub�
 
 ### Windows x64
 
-1. Download the [ZIP](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.4/ShotDraft-v0.2.0-beta.4-windows-x64.zip) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.4/ShotDraft-v0.2.0-beta.4-windows-x64.zip.sha256). Compare the SHA-256 digest with the release notes.
+1. Download the [ZIP](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.5/ShotDraft-v0.2.0-beta.5-windows-x64.zip) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.5/ShotDraft-v0.2.0-beta.5-windows-x64.zip.sha256). Compare the SHA-256 digest with the release notes.
 2. Use **Extract All**. This build is unsigned. If Windows blocks it, stop and report the prompt. Keep Windows security protections enabled.
 3. Double-click **Start ShotDraft.cmd**. Choose **Action** to draw your first path.
 
@@ -97,11 +97,11 @@ Tested on a Windows 11 x64 development machine with Edge.
 
 ### Linux x86_64
 
-Use glibc 2.31 or newer. Download the [archive](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.4/ShotDraft-v0.2.0-beta.4-linux-x86_64.tar.gz) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.4/ShotDraft-v0.2.0-beta.4-linux-x86_64.tar.gz.sha256) into the same folder. Open a terminal there and run
+Use glibc 2.31 or newer. Download the [archive](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.5/ShotDraft-v0.2.0-beta.5-linux-x86_64.tar.gz) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.5/ShotDraft-v0.2.0-beta.5-linux-x86_64.tar.gz.sha256) into the same folder. Open a terminal there and run
 
 ```sh
-sha256sum -c ShotDraft-v0.2.0-beta.4-linux-x86_64.tar.gz.sha256 &&
-tar -xzf ShotDraft-v0.2.0-beta.4-linux-x86_64.tar.gz &&
+sha256sum -c ShotDraft-v0.2.0-beta.5-linux-x86_64.tar.gz.sha256 &&
+tar -xzf ShotDraft-v0.2.0-beta.5-linux-x86_64.tar.gz &&
 cd ShotDraft &&
 ./start-shotdraft.sh examples/studio.shot
 ```
