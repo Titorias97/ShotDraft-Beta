@@ -1,13 +1,37 @@
 # ShotDraft
 
-**Draw the move you want. Preview it in 3D.**
+**Draw on a scene. See the change in 3D.**
 
-Sketch a gesture on a frame, place a doorway on a wall or direct a camera move.
-Export clean references for AI video. The editor runs locally in your browser.
+Sketch an arch, mark a window on a wall or draw where a hand should reach.
+Preview the change, adjust the timing and export clean motion references for
+AI video. ShotDraft runs locally in your browser.
 
-**[Download for Windows x64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.3/ShotDraft-v0.2.0-beta.3-windows-x64.zip)** · **[Download for Linux x86_64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.3/ShotDraft-v0.2.0-beta.3-linux-x86_64.tar.gz)** · [Release notes and checksums](https://github.com/Titorias97/ShotDraft-Beta/releases/tag/v0.2.0-beta.3)
+**[Download for Windows x64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.4/ShotDraft-v0.2.0-beta.4-windows-x64.zip)** · **[Download for Linux x86_64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.4/ShotDraft-v0.2.0-beta.4-linux-x86_64.tar.gz)** · [Release notes and checksums](https://github.com/Titorias97/ShotDraft-Beta/releases/tag/v0.2.0-beta.4)
 
-SparkDesign · Free early beta · v0.2.0-beta.3 · GPU playback with CPU fallback
+SparkDesign · Free early beta · v0.2.0-beta.4 · GPU playback with CPU fallback
+
+## Try beta.4 in a minute
+
+Choose **New / Open → Examples** and search for a scene by name.
+
+| Scene | Try this |
+| --- | --- |
+| **Alley** | In **Draw to Direct**, draw a **Set** box on a blank wall, write “Add a window” and preview the change. |
+| **City Block** | Choose **Draw to Generate** in Draw to Direct. Trace a closed outline on clear ground, set its depth and preview your 3D prop. |
+| **Passing Cart** | In **Draw to Animate**, choose Mia’s left hand and **Grip and follow**. Draw from the wrist to the yellow handle and preview the reach. |
+| **Lift Gate** | Draw a Set arrow from the yellow tip upward. Choose **Move or resize piece → Tip over frames · pitch** and play the range. |
+| **Checkpoint** | At frame 51 select Rio, open **Walk terrain** and choose **Show radius only**. Drag across the image to compare the adjusted grip. |
+
+These edits work offline. Export **Shaded**, **Depth** and **Outline** passes
+with the same camera and timing. Drawings stay out of the renders.
+
+### Optional agent skill
+
+Both downloads include **ShotDraft Starter**. Copy `skills/shotdraft-starter/`
+from the extracted download into your agent’s skills folder. Try asking
+“Use $shotdraft-starter to make a three-second walk and show the last frame.”
+The editor works without an agent. If you already installed a skill separately,
+updating the app leaves that copy alone.
 
 ## On the Mark
 
@@ -65,7 +89,7 @@ contain this feedback page and its media. The application source stays private.
 
 ### Windows x64
 
-1. Download the [ZIP](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.3/ShotDraft-v0.2.0-beta.3-windows-x64.zip) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.3/ShotDraft-v0.2.0-beta.3-windows-x64.zip.sha256). Check the SHA-256 digest against the release notes.
+1. Download the [ZIP](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.4/ShotDraft-v0.2.0-beta.4-windows-x64.zip) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.4/ShotDraft-v0.2.0-beta.4-windows-x64.zip.sha256). Check the SHA-256 digest against the release notes.
 2. Use **Extract All**. This build is unsigned. If Windows blocks it, stop and report the prompt. Keep Windows security protections enabled.
 3. Double-click **Start ShotDraft.cmd**. Choose **Action** to draw your first path.
 
@@ -73,11 +97,11 @@ Tested on a Windows 11 x64 development machine with Edge.
 
 ### Linux x86_64
 
-Use glibc 2.31 or newer. Download the [archive](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.3/ShotDraft-v0.2.0-beta.3-linux-x86_64.tar.gz) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.3/ShotDraft-v0.2.0-beta.3-linux-x86_64.tar.gz.sha256) into the same folder. Open a terminal there and run
+Use glibc 2.31 or newer. Download the [archive](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.4/ShotDraft-v0.2.0-beta.4-linux-x86_64.tar.gz) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.4/ShotDraft-v0.2.0-beta.4-linux-x86_64.tar.gz.sha256) into the same folder. Open a terminal there and run
 
 ```sh
-sha256sum -c ShotDraft-v0.2.0-beta.3-linux-x86_64.tar.gz.sha256 &&
-tar -xzf ShotDraft-v0.2.0-beta.3-linux-x86_64.tar.gz &&
+sha256sum -c ShotDraft-v0.2.0-beta.4-linux-x86_64.tar.gz.sha256 &&
+tar -xzf ShotDraft-v0.2.0-beta.4-linux-x86_64.tar.gz &&
 cd ShotDraft &&
 ./start-shotdraft.sh examples/studio.shot
 ```
