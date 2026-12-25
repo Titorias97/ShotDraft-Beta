@@ -7,9 +7,9 @@
 
 **Draw on a scene. See the change in 3D.** Sketch a prop, direct a character and move the camera. Export the shot as a motion reference for your AI video model.
 
-**[Download for Windows x64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.5/ShotDraft-v0.2.0-beta.5-windows-x64.zip)** · **[Download for Linux x86_64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.5/ShotDraft-v0.2.0-beta.5-linux-x86_64.tar.gz)** · [Install](#install) · [Release notes and checksums](https://github.com/Titorias97/ShotDraft-Beta/releases/tag/v0.2.0-beta.5)
+**[Download for Windows x64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.6/ShotDraft-v0.2.0-beta.6-windows-x64.zip)** · **[Download for Linux x86_64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.6/ShotDraft-v0.2.0-beta.6-linux-x86_64.tar.gz)** · [Install](#install) · [Release notes and checksums](https://github.com/Titorias97/ShotDraft-Beta/releases/tag/v0.2.0-beta.6)
 
-Free beta **v0.2.0-beta.5** by SparkDesign · Runs locally in your browser · No account required
+Free beta **v0.2.0-beta.6** by SparkDesign · Runs locally in your browser · No account required
 
 [![Sorbet Pier and High Five. Sketch a kiosk, a palm and a parasol on the pier, then draw two paths and watch Mia and Rio run in for a high five.](media/sorbet-pier.gif)](media/sorbet-pier.mp4?raw=true)
 
@@ -28,6 +28,14 @@ Free beta **v0.2.0-beta.5** by SparkDesign · Runs locally in your browser · No
 
 Follow the camera as the fighters trade places, then watch where the two beams meet. We staged the movement, timing and camera in ShotDraft. We gave **happyWan** the exported video and two character images to generate the final animation. Both views play at **1.5×**.
 
+## New in beta.6
+
+Direct a boxing exchange, stage a car chase with a tracking camera or turn a short plan into an editable sequence. Add GLB and OBJ models to a project, frame a subject in words and compare the poses before and after a change.
+
+![A chase in the ShotDraft editor using the included Getaway scene](media/editor.png)
+
+Open `examples/getaway.shot` from the extracted folder. Watch the cars from the kerb, then scrub to frame 66 to see the chase camera take over.
+
 ## Try a scene
 
 Open **New / Open → Examples** and search for a scene by name. These edits work offline.
@@ -38,7 +46,9 @@ Open **New / Open → Examples** and search for a scene by name. These edits wor
 | **Draw to Direct** | Alley | Draw a **Set** box on a blank wall, write “Add a window” and compare the preview with the original. |
 | **Draw to Animate** | Passing Cart | Select Mia’s left hand and **Grip and follow**. Draw from her wrist to the yellow handle and play the reach. |
 
-Export **Shaded**, **Depth** and **Outline** passes with the same camera and timing. Your drawings stay out of the renders. Video export requires a separate FFmpeg installation with libx264.
+Export **Shaded**, **Depth**, **Outline** and optional **Normal** passes with the same camera and timing. For reference clips, stills and prompt text, choose **Export video → Package for AI video**. This works in the free app. Your drawings stay out of the renders. Video export requires a separate FFmpeg installation with libx264.
+
+![The export controls for the included Relay scene, including Normal and Package for AI video](media/export.png)
 
 <details>
 <summary>More exercises and two short films</summary>
@@ -77,9 +87,22 @@ Copy `skills/shotdraft-starter/` from either download into your agent’s skills
 
 > Use `$shotdraft-starter` to make a three-second walk and show me the last frame.
 
-**[ShotDraft Director Pro · Optional purchase on Gumroad](https://castrohery.gumroad.com/l/ShotDraft-skill-pro)**
+**[ShotDraft Director Pro · $19 on Gumroad](https://castrohery.gumroad.com/l/ShotDraft-skill-pro)**
 
-Use Pro to turn annotated frames into shot revisions, build sets, check continuity across cuts and compare takes side by side. Prepare reference clips and timed prompts for your video model. The helpers require Python 3.11 or newer. Video delivery also uses FFmpeg and ffprobe.
+Every editor tool works without a skill. Director Pro adds workflows for your agent, including turning annotated frames into revisions and comparing takes across a sequence.
+
+| Workflow | Free + Starter | Pro |
+| --- | --- | --- |
+| Build and revise a scene | Yes | Yes |
+| Prepare reference clips and AI video packages | Included in the app | Included in the app |
+| Get guidance on movement and framing | Basic | Advanced |
+| Plan alternative camera angles with an agent | — | Yes |
+| Check continuity across cuts with an agent | — | Yes |
+| Automate side-by-side take comparisons | — | Yes |
+| Generate procedural sets with an agent | — | Yes |
+| Skill price | Free | $19 |
+
+Pro helpers require Python 3.11 or newer. Video delivery also uses FFmpeg and ffprobe.
 
 Connected AI services are optional. Review what you send to a provider. Separate charges and provider terms may apply.
 
@@ -89,7 +112,7 @@ Choose the package for your system and extract it to a writable folder. GitHub�
 
 ### Windows x64
 
-1. Download the [ZIP](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.5/ShotDraft-v0.2.0-beta.5-windows-x64.zip) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.5/ShotDraft-v0.2.0-beta.5-windows-x64.zip.sha256). Compare the SHA-256 digest with the release notes.
+1. Download the [ZIP](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.6/ShotDraft-v0.2.0-beta.6-windows-x64.zip) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.6/ShotDraft-v0.2.0-beta.6-windows-x64.zip.sha256). Compare the SHA-256 digest with the release notes.
 2. Use **Extract All**. This build is unsigned. If Windows blocks it, stop and report the prompt. Keep Windows security protections enabled.
 3. Double-click **Start ShotDraft.cmd**. Choose **Action** to draw your first path.
 
@@ -97,11 +120,11 @@ Tested on a Windows 11 x64 development machine with Edge.
 
 ### Linux x86_64
 
-Use glibc 2.31 or newer. Download the [archive](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.5/ShotDraft-v0.2.0-beta.5-linux-x86_64.tar.gz) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.5/ShotDraft-v0.2.0-beta.5-linux-x86_64.tar.gz.sha256) into the same folder. Open a terminal there and run
+Use glibc 2.31 or newer. Download the [archive](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.6/ShotDraft-v0.2.0-beta.6-linux-x86_64.tar.gz) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.6/ShotDraft-v0.2.0-beta.6-linux-x86_64.tar.gz.sha256) into the same folder. Open a terminal there and run
 
 ```sh
-sha256sum -c ShotDraft-v0.2.0-beta.5-linux-x86_64.tar.gz.sha256 &&
-tar -xzf ShotDraft-v0.2.0-beta.5-linux-x86_64.tar.gz &&
+sha256sum -c ShotDraft-v0.2.0-beta.6-linux-x86_64.tar.gz.sha256 &&
+tar -xzf ShotDraft-v0.2.0-beta.6-linux-x86_64.tar.gz &&
 cd ShotDraft &&
 ./start-shotdraft.sh examples/studio.shot
 ```
