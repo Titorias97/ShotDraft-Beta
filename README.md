@@ -22,11 +22,11 @@ Free beta **v0.2.0-beta.6** by SparkDesign · Runs locally in your browser · No
 
 ## From blockout to finished animation
 
-[![Stormbreak side by side. Two fighters fire energy beams in the ShotDraft blockout on the left and the happyWan animation on the right.](media/stormbreak.gif)](media/stormbreak.mp4?raw=true)
+[![A kart race from the starting grid to a jump under the lanterns. ShotDraft blockout on the left, finished animation on the right.](media/kart-race.gif)](media/kart-race.mp4?raw=true)
 
-**[Watch Stormbreak · 0:30 · MP4](media/stormbreak.mp4?raw=true)**
+**[Watch the full kart race · 3:03 · 1080p MP4 with sound · 81 MB](media/kart-race.mp4?raw=true)**
 
-Follow the camera as the fighters trade places, then watch where the two beams meet. We staged the movement, timing and camera in ShotDraft. We gave **happyWan** the exported video and two character images to generate the final animation. Both views play at **1.5×**.
+The ShotDraft blockout plays on the left and the finished animation on the right. Watch how the camera follows the pack off the starting grid, cuts to the drivers and catches the karts in midair as they clear the ramp.
 
 ## New in beta.6
 
