@@ -5,20 +5,11 @@
   </picture>
 </h1>
 
-**Draw on a scene. See the change in 3D.** Sketch a prop, direct a character and move the camera. Export the shot as a motion reference for your AI video model.
+**Direct the movement before you generate the video.** Block a scene in 3D, play it from the camera you want and export a visual reference for your AI video model. Change the timing or try a new angle without starting over.
 
 **[Download for Windows x64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.6/ShotDraft-v0.2.0-beta.6-windows-x64.zip)** · **[Download for Linux x86_64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.6/ShotDraft-v0.2.0-beta.6-linux-x86_64.tar.gz)** · [Install](#install) · [Release notes and checksums](https://github.com/Titorias97/ShotDraft-Beta/releases/tag/v0.2.0-beta.6)
 
 Free beta **v0.2.0-beta.6** by SparkDesign · Runs locally in your browser · No account required
-
-[![Sorbet Pier and High Five. Sketch a kiosk, a palm and a parasol on the pier, then draw two paths and watch Mia and Rio run in for a high five.](media/sorbet-pier.gif)](media/sorbet-pier.mp4?raw=true)
-
-**[Watch both scenes with sound · 0:19 · MP4](media/sorbet-pier.mp4?raw=true)**
-
-- **0:00 · Draw to Direct** — Sketch where the ice cream kiosk, palm and parasol should go. Add placement notes and preview the 3D assets from the library.
-- **0:09 · Draw to Animate** — Draw a route for each runner, then set the hand contact for a high five. Watch the replay from a second angle.
-
-**[Watch the introduction · 1:04 · MP4](media/shotdraft.mp4?raw=true)** · [Try a scene](#try-a-scene) · [Starter and Director Pro](#starter-and-director-pro) · [License](#license)
 
 ## From blockout to finished animation
 
@@ -28,15 +19,42 @@ Free beta **v0.2.0-beta.6** by SparkDesign · Runs locally in your browser · No
 
 The ShotDraft blockout plays on the left and the finished animation on the right. Watch how the camera follows the pack off the starting grid, cuts to the drivers and catches the karts in midair as they clear the ramp.
 
-## New in beta.6
+**[Watch the introduction · 1:04 · MP4](media/shotdraft.mp4?raw=true)** · [In development](#in-development-after-beta6) · [Try a scene](#try-a-scene) · [Starter and Director Pro](#starter-and-director-pro) · [License](#license)
 
-Direct a boxing exchange, stage a car chase with a tracking camera or turn a short plan into an editable sequence. Add GLB and OBJ models to a project, frame a subject in words and compare the poses before and after a change.
+## What you can direct in beta.6
+
+- **Action.** Draw a route, stage a boxing exchange or match a hand to a mark on a specific frame. Replay the approach, contact and recovery.
+- **Camera.** Follow a car through a bend, then cut to the driver. Change the framing while the action stays in place.
+- **Your own set.** Bring GLB or OBJ models into a project, sketch a prop or mark a frame for an agent to revise. The camera, movement and notes stay editable.
+- **A whole sequence.** Start with a short text plan, watch the rough cut and open individual shots to refine them. Keep the editable files for the next revision.
+- **Clean references.** Export synchronized motion, depth and outline clips, plus stills and prompt text. Review locally before sharing anything with a video service.
+
+## In development after beta.6
+
+These tools are in the development build. The downloads above still contain beta.6.
+
+| If you want to… | What you can try in the development build |
+| --- | --- |
+| Leave the performance to the video model | Use a colored marker for a runner and keep the lead in full detail. Drag their paths, move the camera and retime the crossing. |
+| Make a hit change the next move | Draw a volley, link a running dodge or a shield, then time the reply from recovery. Rehearse the exchange before applying it. |
+| Stage an aerial fight | Chain strikes, follow the pursuit and knock a flyer through a breakable obstacle. Check the landing from the shot camera. |
+| Bring a simple creature to life | Shape a wing, select its partner in the shot and preview a mirrored flap. Alternate legs or move a pair together. |
+| Direct a quieter scene | Seat two people at a table, time a gesture and pass a prop between them. Check who holds it before and after the handoff. |
+
+## Try the chase camera
 
 ![A chase in the ShotDraft editor using the included Getaway scene](media/editor.png)
 
 Open `examples/getaway.shot` from the extracted folder. Watch the cars from the kerb, then scrub to frame 66 to see the chase camera take over.
 
 ## Try a scene
+
+[![Sorbet Pier and High Five. Sketch a kiosk, a palm and a parasol on the pier, then draw two paths and watch Mia and Rio run in for a high five.](media/sorbet-pier.gif)](media/sorbet-pier.mp4?raw=true)
+
+**[Watch both scenes with sound · 0:19 · MP4](media/sorbet-pier.mp4?raw=true)**
+
+- **0:00 · Draw to Direct** — Sketch where the ice cream kiosk, palm and parasol should go. Add placement notes and preview the 3D assets from the library.
+- **0:09 · Draw to Animate** — Draw a route for each runner, then set the hand contact for a high five. Watch the replay from a second angle.
 
 Open **New / Open → Examples** and search for a scene by name. These edits work offline.
 
@@ -89,17 +107,16 @@ Copy `skills/shotdraft-starter/` from either download into your agent’s skills
 
 **[ShotDraft Director Pro · $19 on Gumroad](https://castrohery.gumroad.com/l/ShotDraft-skill-pro)**
 
-Every editor tool works without a skill. Director Pro adds workflows for your agent, including turning annotated frames into revisions and comparing takes across a sequence.
+Every editor tool and the AI video export are free in the beta. The difference is how much work the skill guides your agent through.
 
-| Workflow | Free + Starter | Pro |
+| Task | Free app + Starter | Director Pro |
 | --- | --- | --- |
-| Build and revise a scene | Yes | Yes |
-| Prepare reference clips and AI video packages | Included in the app | Included in the app |
-| Get guidance on movement and framing | Basic | Advanced |
-| Plan alternative camera angles with an agent | — | Yes |
-| Check continuity across cuts with an agent | — | Yes |
-| Automate side-by-side take comparisons | — | Yes |
-| Generate procedural sets with an agent | — | Yes |
+| Block one action | Make an editable shot and check a preview | Start from the same shot and compare alternative takes |
+| Revise a drawing | Place a prop or adjust a path from a note | Reconcile linked marks, timing and protected ranges |
+| Review movement and camera | Inspect a key frame and adjust framing | Compare synchronized angles and inspect contact and release |
+| Work across cuts | Use the app’s sequence tools | Check continuity and source frames on both sides of each cut |
+| Build sets | Draw and place scenery in the editor | Generate reusable geometry from a procedural recipe |
+| Deliver references | Export clips, stills and prompt text in the app | Prepare prompts by beat and verify media timing and file hashes |
 | Skill price | Free | $19 |
 
 Pro helpers require Python 3.11 or newer. Video delivery also uses FFmpeg and ffprobe.
