@@ -7,21 +7,21 @@
 
 **Direct the movement before you generate the video.** Block a scene in 3D, play it from the camera you want and export a visual reference for your AI video model. Change the timing or try a new angle without starting over.
 
-**[Download for Windows x64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.6/ShotDraft-v0.2.0-beta.6-windows-x64.zip)** · **[Download for Linux x86_64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.6/ShotDraft-v0.2.0-beta.6-linux-x86_64.tar.gz)** · [Install](#install) · [Release notes and checksums](https://github.com/Titorias97/ShotDraft-Beta/releases/tag/v0.2.0-beta.6)
+**[Download for Windows x64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.7/ShotDraft-v0.2.0-beta.7-windows-x64.zip)** · **[Download for Linux x86_64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.7/ShotDraft-v0.2.0-beta.7-linux-x86_64.tar.gz)** · [Install](#install) · [Release notes and checksums](https://github.com/Titorias97/ShotDraft-Beta/releases/tag/v0.2.0-beta.7)
 
-Free beta **v0.2.0-beta.6** by SparkDesign · Runs locally in your browser · No account required
+Free beta **v0.2.0-beta.7** by SparkDesign · Runs locally in your browser · No account required
 
-## From blockout to finished animation
-
-[![A kart race from the starting grid to a jump under the lanterns. ShotDraft blockout on the left, finished animation on the right.](media/kart-race.gif)](media/kart-race.mp4?raw=true)
+<p align="center">
+  <a href="media/kart-race.mp4?raw=true"><img src="media/kart-race.gif" width="100%" alt="Kart race from the starting grid to the jump. ShotDraft blockout on the left, finished animation on the right."></a>
+</p>
 
 **[Watch the full kart race · 3:03 · 1080p MP4 with sound · 81 MB](media/kart-race.mp4?raw=true)**
 
-The ShotDraft blockout plays on the left and the finished animation on the right. Watch how the camera follows the pack off the starting grid, cuts to the drivers and catches the karts in midair as they clear the ramp.
+Watch the pack leave the grid. The ShotDraft blockout on the left sets the timing and camera. The finished animation on the right was made separately.
 
-**[Watch the introduction · 1:04 · MP4](media/shotdraft.mp4?raw=true)** · [In development](#in-development-after-beta6) · [Try a scene](#try-a-scene) · [Starter and Director Pro](#starter-and-director-pro) · [License](#license)
+[New in beta.7](#new-in-beta7) · [First shot](#your-first-shot) · [Watch the demos](#demo-gallery) · [Director Pro](#starter-and-director-pro) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Feedback](#feedback)
 
-## What you can direct in beta.6
+## Direct a scene from start to finish
 
 - **Action.** Draw a route, stage a boxing exchange or match a hand to a mark on a specific frame. Replay the approach, contact and recovery.
 - **Camera.** Follow a car through a bend, then cut to the driver. Change the framing while the action stays in place.
@@ -29,11 +29,11 @@ The ShotDraft blockout plays on the left and the finished animation on the right
 - **A whole sequence.** Start with a short text plan, watch the rough cut and open individual shots to refine them. Keep the editable files for the next revision.
 - **Clean references.** Export synchronized motion, depth and outline clips, plus stills and prompt text. Review locally before sharing anything with a video service.
 
-## In development after beta.6
+## New in beta.7
 
-These tools are in the development build. The downloads above still contain beta.6.
+Try **New / Open → Empty stage** and choose **Blocking**. Add a person, scrub forward and click the destination on the map. Play the move, then choose **Camera → Follow** to see it from a moving camera.
 
-| If you want to… | What you can try in the development build |
+| If you want to… | Try this in beta.7 |
 | --- | --- |
 | Leave the performance to the video model | Use a colored marker for a runner and keep the lead in full detail. Drag their paths, move the camera and retime the crossing. |
 | Make a hit change the next move | Draw a volley, link a running dodge or a shield, then time the reply from recovery. Rehearse the exchange before applying it. |
@@ -41,13 +41,61 @@ These tools are in the development build. The downloads above still contain beta
 | Bring a simple creature to life | Shape a wing, select its partner in the shot and preview a mirrored flap. Alternate legs or move a pair together. |
 | Direct a quieter scene | Seat two people at a table, time a gesture and pass a prop between them. Check who holds it before and after the handoff. |
 
-## Try the chase camera
+## See the timing of a counterpunch
 
-![A chase in the ShotDraft editor using the included Getaway scene](media/editor.png)
+> “Can we see the uppercut miss and the counter land?”
 
-Open `examples/getaway.shot` from the extracted folder. Watch the cars from the kerb, then scrub to frame 66 to see the chase camera take over.
+[![Last Round. Teal blocks a body shot. Gold slips the uppercut and counters.](media/last-round.gif)](media/last-round.mp4?raw=true)
 
-## Try a scene
+**[Watch Last Round at 24 fps](media/last-round.mp4?raw=true)** · The wide shot shows the footwork. The cut brings us close enough to see daylight between the glove and the chin.
+
+This take uses the **Brace** drill from the free beta with a custom rooftop ring, gloves and two camera angles. Change the framing in ShotDraft and replay the same exchange without moving either fighter.
+
+## Your first shot
+
+Try a different camera angle on the original **Brace** drill.
+
+1. **Open the drill.** After extracting the app, drag `docs/brace.shot` onto **Start ShotDraft.cmd** on Windows. On Linux, run `./start-shotdraft.sh docs/brace.shot` from the app folder. Leave the terminal open.
+2. **Loop the exchange.** Go to frame **8** and click **In**, then go to **91** and click **Out**. Enable **Loop** and play. Watch the block at frame **42**, the slip at **63** and the counter at **78**.
+3. **Reframe the miss.** Pause at **63**. Under **Camera → Frame a subject**, choose **rune**, **Medium** and **Left side**, then click **Frame**. Replay the loop and watch the gap between the fist and the face. Use **Undo** to compare, or **Save .shot** to keep a copy outside the app folder.
+
+**Try drawing next.** Open Skyfall and choose **Draw to Direct → Effect → Beam**. Draw from the lantern to the glider. Preview the change, then apply it. [Watch the edit · 10 s](media/drawing.mp4?raw=true) · [Export a reference clip](#from-a-scene-to-an-ai-video-package)
+
+[Watch the introduction · 1:04](media/shotdraft.mp4?raw=true) · [Install and troubleshoot](#install)
+
+## Demo gallery
+
+Choose a preview to open a short, silent MP4. All seven demos use scenes included in the free beta. Open the named file in the extracted folder to try it yourself.
+
+| [![Teal boxer jabbing into a raised guard](media/boxing-preview.jpg)](media/boxing.mp4?raw=true) | [![Camera close to the exchange between two actors](media/camera-preview.jpg)](media/camera.mp4?raw=true) |
+| --- | --- |
+| **[Boxing · 4 s](media/boxing.mp4?raw=true)** — Watch the jab, slip and counter in `docs/rhythm.shot`. | **[Camera direction · 5 s](media/camera.mp4?raw=true)** — Follow the push-in and reverse angle in `examples/exchange-cinema.shot`. |
+| [![Camera following two cars into a bend](media/vehicles-preview.jpg)](media/vehicles.mp4?raw=true) | [![Runners crossing between two spectator sections](media/crowds-preview.jpg)](media/crowds.mp4?raw=true) |
+| **[Vehicle chase · 4 s](media/vehicles.mp4?raw=true)** — See the camera pick up the cars in `examples/getaway.shot`. | **[Crowds · 4 s](media/crowds.mp4?raw=true)** — Track the gold runners between spectators in `docs/crowd-parade.shot`. |
+| [![Arrow drawn between the lantern and glider in Skyfall](media/drawing-preview.jpg)](media/drawing.mp4?raw=true) | [![Ferry draft with a driver and passenger](media/film-preview.jpg)](media/film.mp4?raw=true) |
+| **[Draw to Direct · 10 s](media/drawing.mp4?raw=true)** — Draw and preview a beam in `examples/skyfall.shot`. | **[Film drafting · 8 s](media/film.mp4?raw=true)** — Read three lines of `examples/ferry.plan`, then watch excerpts from shots 25–27. |
+
+### From a scene to an AI video package
+
+[![Relay in Shaded, Depth, Ink and Normal at the same instant](media/export-preview.jpg)](media/export.mp4?raw=true)
+
+**[Watch the four passes · 4 s](media/export.mp4?raw=true)** — Follow the yellow marker in `examples/relay.shot`. Each view shares the same camera and timing.
+
+Choose **Export video → Package for AI video** for reference clips, stills and prompt text. This is free. Video export needs FFmpeg with libx264. Review the files before sending them to any service.
+
+<details>
+<summary>Open the editor and export screenshots</summary>
+
+![Getaway in the ShotDraft editor](media/editor.png)
+
+Scrub to frame 66 in Getaway to see the chase camera take over.
+
+![Relay export controls with Normal and Package for AI video](media/export.png)
+
+</details>
+
+<details>
+<summary>Try more scenes and drawing exercises</summary>
 
 [![Sorbet Pier and High Five. Sketch a kiosk, a palm and a parasol on the pier, then draw two paths and watch Mia and Rio run in for a high five.](media/sorbet-pier.gif)](media/sorbet-pier.mp4?raw=true)
 
@@ -63,13 +111,6 @@ Open **New / Open → Examples** and search for a scene by name. These edits wor
 | **Draw to Generate** | City Block | In **Draw to Direct**, choose **Draw to Generate**. Trace a closed outline on the ground, set its depth and preview the 3D prop. |
 | **Draw to Direct** | Alley | Draw a **Set** box on a blank wall, write “Add a window” and compare the preview with the original. |
 | **Draw to Animate** | Passing Cart | Select Mia’s left hand and **Grip and follow**. Draw from her wrist to the yellow handle and play the reach. |
-
-Export **Shaded**, **Depth**, **Outline** and optional **Normal** passes with the same camera and timing. For reference clips, stills and prompt text, choose **Export video → Package for AI video**. This works in the free app. Your drawings stay out of the renders. Video export requires a separate FFmpeg installation with libx264.
-
-![The export controls for the included Relay scene, including Normal and Package for AI video](media/export.png)
-
-<details>
-<summary>More exercises and two short films</summary>
 
 ### On the Mark
 
@@ -89,7 +130,7 @@ Watch the fighter shift weight before the blade drops. The film uses a custom sc
 
 ### Timing and clearance
 
-- **First Shot.html** walks you through a [four-frame timing exercise](media/studio.gif).
+- **First Shot.html** walks you through a four-frame timing exercise.
 - **Lift Gate** — Draw a Set arrow upward from the yellow tip. Choose **Move or resize piece → Tip over frames · pitch** and play the range.
 - **Checkpoint** — At frame 51 select Rio, open **Walk terrain** and choose **Show radius only**. Drag across the image to compare the adjusted grip.
 
@@ -106,6 +147,10 @@ Copy `skills/shotdraft-starter/` from either download into your agent’s skills
 > Use `$shotdraft-starter` to make a three-second walk and show me the last frame.
 
 **[ShotDraft Director Pro · $19 on Gumroad](https://castrohery.gumroad.com/l/ShotDraft-skill-pro)**
+
+[![Four camera takes of the same handoff at frame 30](media/director-pro-preview.jpg)](media/director-pro.mp4?raw=true)
+
+**[Watch Director Pro · 12 s](media/director-pro.mp4?raw=true)** — Compare four Last Token takes at frames 24 and 30. Watch the departing fingers in B and D. Inspect both cuts in Trio, then see the selected take with matching Shaded, Depth, Outline and Normal passes.
 
 Every editor tool and the AI video export are free in the beta. The difference is how much work the skill guides your agent through.
 
@@ -129,24 +174,28 @@ Choose the package for your system and extract it to a writable folder. GitHub�
 
 ### Windows x64
 
-1. Download the [ZIP](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.6/ShotDraft-v0.2.0-beta.6-windows-x64.zip) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.6/ShotDraft-v0.2.0-beta.6-windows-x64.zip.sha256). Compare the SHA-256 digest with the release notes.
-2. Use **Extract All**. This build is unsigned. If Windows blocks it, stop and report the prompt. Keep Windows security protections enabled.
+1. Download the [ZIP](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.7/ShotDraft-v0.2.0-beta.7-windows-x64.zip) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.7/ShotDraft-v0.2.0-beta.7-windows-x64.zip.sha256). Compare the SHA-256 digest with the release notes.
+2. Use **Extract All**. The Windows executable has no publisher certificate. If Windows blocks it, stop and report the prompt. Keep Windows security protections enabled.
 3. Double-click **Start ShotDraft.cmd**. Choose **Action** to draw your first path.
 
 Tested on a Windows 11 x64 development machine with Edge.
 
 ### Linux x86_64
 
-Use glibc 2.31 or newer. Download the [archive](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.6/ShotDraft-v0.2.0-beta.6-linux-x86_64.tar.gz) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.6/ShotDraft-v0.2.0-beta.6-linux-x86_64.tar.gz.sha256) into the same folder. Open a terminal there and run
+Use glibc 2.31 or newer. Download the [archive](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.7/ShotDraft-v0.2.0-beta.7-linux-x86_64.tar.gz) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.7/ShotDraft-v0.2.0-beta.7-linux-x86_64.tar.gz.sha256) into the same folder. Open a terminal there and run
 
 ```sh
-sha256sum -c ShotDraft-v0.2.0-beta.6-linux-x86_64.tar.gz.sha256 &&
-tar -xzf ShotDraft-v0.2.0-beta.6-linux-x86_64.tar.gz &&
+sha256sum -c ShotDraft-v0.2.0-beta.7-linux-x86_64.tar.gz.sha256 &&
+tar -xzf ShotDraft-v0.2.0-beta.7-linux-x86_64.tar.gz &&
 cd ShotDraft &&
-./start-shotdraft.sh examples/studio.shot
+./start-shotdraft.sh docs/brace.shot
 ```
 
-Run `./start-shotdraft.sh` without a file for a new project. Tested in Ubuntu 26.04 under WSL. Native desktop auto-launch is unverified. If your browser stays closed, open the local address printed in the terminal.
+Run `./start-shotdraft.sh` without a file for a new project. Tested in Ubuntu 26.04 under WSL. Native desktop auto-launch is unverified.
+
+### If the editor does not open
+
+Keep the launcher terminal open. Paste its local address into your browser on the same computer. Keep that address private. If video export is unavailable, you can still edit and save without FFmpeg.
 
 ### Save your work
 
@@ -156,7 +205,9 @@ Leave the terminal open while editing. Keep projects outside the app folder. Use
 
 Choose **Adaptive** for everyday playback or **Cinematic** for a larger WebGPU preview, up to 1920 pixels on the long edge. The playback bar shows the renderer and resolution. CPU playback is available if the GPU is unavailable.
 
-**Upgrading from beta.2 or earlier?** Download and extract this build once. Signed update checks and installation are on by default, including beta releases. ShotDraft checks about once daily using system curl. Choose **New / Open → Updates** to opt out or check manually. When an update is ready, save your work and reopen the same launcher. There is no forced restart. **Restore original version** disables automatic updates.
+**Upgrading from beta.2 or earlier?** Download and extract this build once.
+
+Automatic updates are on by default, including beta releases. ShotDraft verifies the signature before it activates an update. ShotDraft checks about once daily using system curl. Choose **New / Open → Updates** to opt out or check manually. When an update is ready, save your work and reopen the same launcher. There is no forced restart. **Restore original version** disables automatic updates.
 
 ## License
 
