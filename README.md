@@ -12,6 +12,13 @@
 Free beta **v0.2.0-beta.7** by SparkDesign · Runs locally in your browser · No account required
 
 <p align="center">
+  <a href="https://www.youtube.com/watch?v=w6LxuytKZJc">
+    <img src="https://i.ytimg.com/vi/w6LxuytKZJc/maxresdefault.jpg" width="480" alt="Stop Explaining, Start Drawing — ShotDraft launch trailer"><br>
+    <strong>Watch the launch trailer on YouTube</strong>
+  </a>
+</p>
+
+<p align="center">
   <a href="media/kart-race.mp4?raw=true"><img src="media/kart-race.gif" width="100%" alt="Kart race from the starting grid to the jump. ShotDraft blockout on the left, finished animation on the right."></a>
 </p>
 
