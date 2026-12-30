@@ -213,7 +213,7 @@ Tested on a Windows 11 x64 development machine with Edge.
 
 ### Linux x86_64
 
-Use glibc 2.31 or newer. Download the [archive](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.8/ShotDraft-v0.2.0-beta.8-linux-x86_64.tar.gz) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.8/ShotDraft-v0.2.0-beta.8-linux-x86_64.tar.gz.sha256) into the same folder. Open a terminal there and run
+Run `ldd --version` first. The Linux build requires glibc 2.43 or newer. Download the [archive](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.8/ShotDraft-v0.2.0-beta.8-linux-x86_64.tar.gz) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.8/ShotDraft-v0.2.0-beta.8-linux-x86_64.tar.gz.sha256) into the same folder. Open a terminal there and run
 
 ```sh
 sha256sum -c ShotDraft-v0.2.0-beta.8-linux-x86_64.tar.gz.sha256 &&
