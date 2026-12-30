@@ -7,9 +7,9 @@
 
 **Direct the movement before you generate the video.** Block a scene in 3D, play it from the camera you want and export a visual reference for your AI video model. Change the timing or try a new angle without starting over.
 
-**[Download for Windows x64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.7/ShotDraft-v0.2.0-beta.7-windows-x64.zip)** · **[Download for Linux x86_64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.7/ShotDraft-v0.2.0-beta.7-linux-x86_64.tar.gz)** · [Install](#install) · [Release notes and checksums](https://github.com/Titorias97/ShotDraft-Beta/releases/tag/v0.2.0-beta.7)
+**[Download for Windows x64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.8/ShotDraft-v0.2.0-beta.8-windows-x64.zip)** · **[Download for Linux x86_64](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.8/ShotDraft-v0.2.0-beta.8-linux-x86_64.tar.gz)** · [Install](#install) · [Release notes and checksums](https://github.com/Titorias97/ShotDraft-Beta/releases/tag/v0.2.0-beta.8)
 
-Free beta **v0.2.0-beta.7** by SparkDesign · Runs locally in your browser · No account required
+Free beta **v0.2.0-beta.8** by SparkDesign · Runs locally in your browser · No account required
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=w6LxuytKZJc">
@@ -26,7 +26,7 @@ Free beta **v0.2.0-beta.7** by SparkDesign · Runs locally in your browser · No
 
 Watch the pack leave the grid. The ShotDraft blockout on the left sets the timing and camera. The finished animation on the right was made separately.
 
-[New in beta.7](#new-in-beta7) · [First shot](#your-first-shot) · [Watch the demos](#demo-gallery) · [Director Pro](#starter-and-director-pro) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Feedback](#feedback)
+[New in beta.8](#new-in-beta8) · [First shot](#your-first-shot) · [Watch the demos](#demo-gallery) · [Director Pro](#starter-and-director-pro) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Feedback](#feedback)
 
 ## Direct a scene from start to finish
 
@@ -36,11 +36,24 @@ Watch the pack leave the grid. The ShotDraft blockout on the left sets the timin
 - **A whole sequence.** Start with a short text plan, watch the rough cut and open individual shots to refine them. Keep the editable files for the next revision.
 - **Clean references.** Export synchronized motion, depth and outline clips, plus stills and prompt text. Review locally before sharing anything with a video service.
 
-## New in beta.7
+## New in beta.8
+
+Draw on the paused shot, then use the sketch to arrange the set and pose the cast.
+
+- **Draw a walk or a camera move.** Trace a route in the picture and compare the same frame before applying it. Redraw a marked section, place a step on an exact frame or send the camera out and back.
+- **Sketch over a frame.** In **Draw to Direct**, use pens, ovals, a partial eraser and colors picked from the shot. Move or resize a sketch without redrawing it. Drawings stay out of exported clips.
+- **Arrange with your sketch as a guide.** Open **World Builder** and drag people and props into place under the drawing.
+- **Pose a mannequin by hand.** Choose **Pose** and pull a hand, foot, elbow, knee, head or the hips. The ankles stay planted when you lower the hips.
+- **Try an experimental reach.** **Reach** adds a lean, **Step** adds one step and a return, and **Follow** leads a walk by the hand. All three start off. **Step** and **Follow** do not avoid obstacles. Check the feet and the path at normal speed.
+- **Play Draft more steadily on the CPU.** **Adaptive** lowers the preview size during playback when needed. Pausing restores the full still.
+
+Keep an untouched copy of projects from beta.7. Older builds can reject custom pen sizes and elbow poses saved in beta.8. See the [changelog](CHANGELOG.md).
+
+## More ways to direct
 
 Try **New / Open → Empty stage** and choose **Blocking**. Add a person, scrub forward and click the destination on the map. Play the move, then choose **Camera → Follow** to see it from a moving camera.
 
-| If you want to… | Try this in beta.7 |
+| If you want to… | Try this |
 | --- | --- |
 | Leave the performance to the video model | Use a colored marker for a runner and keep the lead in full detail. Drag their paths, move the camera and retime the crossing. |
 | Make a hit change the next move | Draw a volley, link a running dodge or a shield, then time the reply from recovery. Rehearse the exchange before applying it. |
@@ -60,13 +73,24 @@ This take uses the **Brace** drill from the free beta with a custom rooftop ring
 
 ## Your first shot
 
-Try a different camera angle on the original **Brace** drill.
+[Install ShotDraft](#install) and start it. This exercise works offline.
+
+1. **Open the practice shot.** In the start window, stay on **Templates** and choose **Draw a walk**. From the editor, choose **New / Open** first.
+2. **Draw the route.** Drag from Mira’s feet to the gold mark, bending the line on the way, then release. The three-second walk loops.
+3. **Compare and keep it.** Pause at the turn and choose **Show original** to see the same frame before your change. Choose **Apply path** to keep the walk or **Discard** to leave the shot alone. One **Undo** restores the previous route.
+4. **Save a copy.** Choose **Save .shot** and pick a place outside the app folder.
+
+**Next, sketch and pose.** Pause and choose **Draw to Direct**. Draw where Mira should stand, then choose **World Builder**. Drag her into place, which shifts her whole walk. Choose **Pose** and pull a hand. A single pose key holds across the shot. **Apply & return** keeps the change. Review your drawing against the updated shot before you draw again.
+
+### Try a different camera angle
+
+Use the original **Brace** drill.
 
 1. **Open the drill.** After extracting the app, drag `docs/brace.shot` onto **Start ShotDraft.cmd** on Windows. On Linux, run `./start-shotdraft.sh docs/brace.shot` from the app folder. Leave the terminal open.
 2. **Loop the exchange.** Go to frame **8** and click **In**, then go to **91** and click **Out**. Enable **Loop** and play. Watch the block at frame **42**, the slip at **63** and the counter at **78**.
 3. **Reframe the miss.** Pause at **63**. Under **Camera → Frame a subject**, choose **rune**, **Medium** and **Left side**, then click **Frame**. Replay the loop and watch the gap between the fist and the face. Use **Undo** to compare, or **Save .shot** to keep a copy outside the app folder.
 
-**Try drawing next.** Open Skyfall and choose **Draw to Direct → Effect → Beam**. Draw from the lantern to the glider. Preview the change, then apply it. [Watch the edit · 10 s](media/drawing.mp4?raw=true) · [Export a reference clip](#from-a-scene-to-an-ai-video-package)
+**Draw an effect.** Open Skyfall and choose **Draw to Direct → Effect → Beam**. Draw from the lantern to the glider. Preview the change, then apply it. [Watch the edit · 10 s](media/drawing.mp4?raw=true) · [Export a reference clip](#from-a-scene-to-an-ai-video-package)
 
 [Watch the introduction · 1:04](media/shotdraft.mp4?raw=true) · [Install and troubleshoot](#install)
 
@@ -181,24 +205,24 @@ Choose the package for your system and extract it to a writable folder. GitHub�
 
 ### Windows x64
 
-1. Download the [ZIP](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.7/ShotDraft-v0.2.0-beta.7-windows-x64.zip) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.7/ShotDraft-v0.2.0-beta.7-windows-x64.zip.sha256). Compare the SHA-256 digest with the release notes.
+1. Download the [ZIP](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.8/ShotDraft-v0.2.0-beta.8-windows-x64.zip) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.8/ShotDraft-v0.2.0-beta.8-windows-x64.zip.sha256). Compare the SHA-256 digest with the release notes.
 2. Use **Extract All**. The Windows executable has no publisher certificate. If Windows blocks it, stop and report the prompt. Keep Windows security protections enabled.
-3. Double-click **Start ShotDraft.cmd**. Choose **Action** to draw your first path.
+3. Double-click **Start ShotDraft.cmd**. Then follow [Your first shot](#your-first-shot).
 
 Tested on a Windows 11 x64 development machine with Edge.
 
 ### Linux x86_64
 
-Use glibc 2.31 or newer. Download the [archive](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.7/ShotDraft-v0.2.0-beta.7-linux-x86_64.tar.gz) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.7/ShotDraft-v0.2.0-beta.7-linux-x86_64.tar.gz.sha256) into the same folder. Open a terminal there and run
+Use glibc 2.31 or newer. Download the [archive](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.8/ShotDraft-v0.2.0-beta.8-linux-x86_64.tar.gz) and [checksum](https://github.com/Titorias97/ShotDraft-Beta/releases/download/v0.2.0-beta.8/ShotDraft-v0.2.0-beta.8-linux-x86_64.tar.gz.sha256) into the same folder. Open a terminal there and run
 
 ```sh
-sha256sum -c ShotDraft-v0.2.0-beta.7-linux-x86_64.tar.gz.sha256 &&
-tar -xzf ShotDraft-v0.2.0-beta.7-linux-x86_64.tar.gz &&
+sha256sum -c ShotDraft-v0.2.0-beta.8-linux-x86_64.tar.gz.sha256 &&
+tar -xzf ShotDraft-v0.2.0-beta.8-linux-x86_64.tar.gz &&
 cd ShotDraft &&
-./start-shotdraft.sh docs/brace.shot
+./start-shotdraft.sh
 ```
 
-Run `./start-shotdraft.sh` without a file for a new project. Tested in Ubuntu 26.04 under WSL. Native desktop auto-launch is unverified.
+Then follow [Your first shot](#your-first-shot). To open a scene directly, add its name, as in `./start-shotdraft.sh docs/brace.shot`. Tested in Ubuntu 26.04 under WSL. Native desktop auto-launch is unverified.
 
 ### If the editor does not open
 

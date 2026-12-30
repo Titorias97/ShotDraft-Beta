@@ -6,8 +6,9 @@ These are priorities for the beta. The order can change as we learn from people 
 
 ## Current focus
 
-- **Human movement.** Keep the feet planted through quick changes of direction. Follow the weight through a punch, a miss and the recovery into guard.
+- **Human movement.** Keep the feet planted through quick changes of direction. Follow the weight through a punch, a miss and the recovery into guard. Refine the experimental reach, step and hand-led walk.
 - **Two people in contact.** Keep a grip or block believable while both performers move. Check the approach and release from more than one angle.
+- **Drawing on the shot.** Make it easier to go from a sketch to a placed, posed scene and to review older drawings after the layout changes.
 - **Saving and reopening.** Make it clearer which edits are saved and how to recover a take.
 
 ## Next areas to test

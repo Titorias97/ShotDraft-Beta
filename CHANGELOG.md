@@ -2,6 +2,20 @@
 
 [Back to ShotDraft](README.md) · [Roadmap](ROADMAP.md)
 
+## 0.2.0-beta.8
+
+[Release notes, downloads and checksums](https://github.com/Titorias97/ShotDraft-Beta/releases/tag/v0.2.0-beta.8)
+
+- Draw a walk in the shot, compare it on the same frame and redraw a marked section. Place a step on an exact frame and add an optional glance toward the camera.
+- Draw a camera move out and back. Check the framing at the turn before applying it.
+- Sketch on a paused shot with new pen sizes, ovals, a partial eraser and a color picker. Move and resize plain sketches.
+- Open **World Builder** with the sketch as a guide. Drag people and props, turn eligible selections by 90 degrees and return to the same frame.
+- Pose hands, feet, elbows, knees, the head and the hips in the picture. Each drag is one Undo step.
+- Try **Reach**, **Step** and **Follow** for moving the body or leading a walk by the hand. These options are experimental and start off.
+- Keep software playback closer to the shot clock with **Adaptive**. It can reduce the preview size while playing.
+
+**Going back to beta.7?** Keep an untouched copy of your project. Older builds can reject custom pen sizes and elbow poses saved in beta.8.
+
 ## 0.2.0-beta.7
 
 [Release notes, downloads and checksums](https://github.com/Titorias97/ShotDraft-Beta/releases/tag/v0.2.0-beta.7)
